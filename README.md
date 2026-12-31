@@ -4,7 +4,7 @@
 
 ---
 
-## 📖 Übersicht & Motivation
+## Übersicht & Motivation
 
 In modernen Security Operations Centern (SOC), der digitalen Forensik und der Malware-Analyse stellt die verlässliche Erkennung von verschlüsselten Datenfragmenten eine zentrale Herausforderung dar. Insbesondere moderne **Ransomware** verschlüsselt Dateien selektiv oder partiell in Blöcken (Intermittent Encryption).
 
@@ -15,7 +15,7 @@ Dieses Software-Framework implementiert ein multivariates statistisches Analysev
 
 ---
 
-## 📐 Mathematisch-Statistisches Fundament (`analyzer.py`)
+## Mathematisch-Statistisches Fundament (`analyzer.py`)
 
 ### 1. Shannon-Entropie ($H$)
 Die Entropie misst den mittleren Informationsgehalt pro Byte:
@@ -43,7 +43,7 @@ $$\sigma = \sqrt{\frac{1}{256}\sum_{i=0}^{255}(O_i - E_i)^2}$$
 
 ---
 
-## 🏗️ Projekt- und Modul-Architektur
+## Projekt- und Modul-Architektur
 
 ```text
 ├── analyzer.py          # Mathematische Berechnungen & Sliding Window
@@ -56,7 +56,7 @@ $$\sigma = \sqrt{\frac{1}{256}\sum_{i=0}^{255}(O_i - E_i)^2}$$
 
 ---
 
-## 🚀 Installation & Schnellstart
+## Installation & Schnellstart
 
 ### 1. Python-Umgebung einrichten
 ```bash
@@ -93,7 +93,7 @@ Das Dashboard öffnet sich automatisch unter `http://localhost:8501`.
 
 ---
 
-## 🎨 HSNR Corporate Design Spezifikation
+## HSNR Corporate Design Spezifikation
 
 * **Primärfarbe:** `#003366` (HSNR Dunkelblau für Titles, Hauptbuttons & Rahmen)
 * **Sekundärfarbe:** `#0066B3` (Mittelblau für Diagramme & Badges)
@@ -105,7 +105,7 @@ Das Dashboard öffnet sich automatisch unter `http://localhost:8501`.
 
 ---
 
-## 🧪 Akademische Referenzen
+## Akademische Referenzen
 
 1. **Shannon, C. E. (1948):** *A Mathematical Theory of Communication.* Bell System Technical Journal, 27(3), 379–423.
 2. **Rukhin, A. et al. (2010):** *A Statistical Test Suite for Random and Pseudorandom Number Generators for Cryptographic Applications.* NIST Special Publication 800-22 Rev. 1a.
